@@ -1145,7 +1145,7 @@
       <a name="label" val="S_BRANCH"/>
       <a name="labelfont" val="SansSerif plain 12"/>
     </comp>
-    <comp lib="0" loc="(970,670)" name="Tunnel">
+    <comp lib="0" loc="(960,670)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="PC_WRITE"/>
       <a name="labelfont" val="SansSerif plain 12"/>
@@ -1261,6 +1261,7 @@
     <wire from="(960,610)" to="(970,610)"/>
     <wire from="(960,630)" to="(970,630)"/>
     <wire from="(960,650)" to="(970,650)"/>
+    <wire from="(960,670)" to="(970,670)"/>
   </circuit>
   <circuit name="Instruction_Decoder">
     <a name="appearance" val="custom"/>
